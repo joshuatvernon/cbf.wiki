@@ -21,8 +21,7 @@ Here is the `cbf` package.json file...
     "postversion": "npm run --silent tag:update-latest && git push -u origin $(git rev-parse --abbrev-ref HEAD) && git push --follow-tags",
     "current-version": "echo $npm_package_version",
     "latest-published-version": "npm view cbf version"
-  },
-  ...
+  }
 }
 ```
 As you can see there is a lot of useful commands under the `scripts` attribute.
