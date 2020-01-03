@@ -3,7 +3,7 @@
 * [How to use `cbf`?](https://github.com/joshuatvernon/cbf/wiki/How-to-use-cbf%3F)
 
 ### Scripts
-* How to write a simple `cbf` script
+* [How to write a simple `cbf` script](https://github.com/joshuatvernon/cbf/wiki/How-to-write-a-simple-cbf-script)
 * How to write an advanced `cbf` script
 
 ### Projects
