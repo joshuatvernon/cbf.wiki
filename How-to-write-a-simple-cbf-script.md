@@ -3,7 +3,7 @@ Simple scripts are made up of _options_ and _commands_.
 2. _options_ are stored as keys
 3. _commands_ are stored as values
 
-### Using `yml`
+### Using `yaml`
 
 1. Choose a name for your CLI e.g. `hello`
 2. Add an _option_ for users to select to run the _command_
