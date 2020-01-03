@@ -1,10 +1,8 @@
-Here is the `cbf` package.json file. As you can see there is a lot of useful commands under the `scripts` attribute. They can be run by running `npm` and then the name of the attribute. However, since there are a lot it can be hard to remember them all and annoying to type. Let alone learn when you're working on a project for the first time. So `cbf` can parse them and turn them into a CLI 🦥
+Here is the `cbf` package.json file...
 ```json
 {
   "name": "cbf",
-  "version": "2.0.10",
-  "description": "A package for creating scripts to store and run your most commonly used CLI commands for a repo or just in general",
-  "main": "index.js",
+  "author": "Joshua Vernon",
   "scripts": {
     "refresh": "rm -rf ./node_modules ./package-lock.json && npm install",
     "lint": "eslint \"./**/*.js\"",
@@ -24,31 +22,16 @@ Here is the `cbf` package.json file. As you can see there is a lot of useful com
     "current-version": "echo $npm_package_version",
     "latest-published-version": "npm view cbf version"
   },
-  "author": "Joshua Vernon",
-  "engines": {
-    "node": ">=0.10"
-  },
-  "license": "MIT",
-  "dependencies": {
-    ...
-  },
-  "devDependencies": {
-    ...
-  },
-  "keywords": [
-    ...
-  ],
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/joshuatvernon/cbf"
-  },
-  "bin": {
-    "cbf": "index.js"
-  }
+  ...
 }
 ```
+As you can see there is a lot of useful commands under the `scripts` attribute.
 
-Then all you have to do to run them is run and they'll open in a CLI (optionally, use to `-d` flag to see what command will be run)
+They can be run by running `npm <command_name>`. However, if you don't know they're there you'll have to open to `package.json` file and copy and paste them or just try to learn and remember them.
+
+Instead, `cbf` can actually just parse them in real time and turn them into a CLI 🦥 for you!
+
+All you have to do is run `cbf` or `cbf -j` (optionally, use to `-d` flag to see what command will be run)
 ```
 $ cbf
 Running scripts from package.json file
