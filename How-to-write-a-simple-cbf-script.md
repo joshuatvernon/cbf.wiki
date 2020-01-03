@@ -32,6 +32,8 @@ hello:
 }
 ```
 
+You can fine more example advanced scripts [here](https://github.com/joshuatvernon/cbf/tree/master/examples/simple).
+
 ### Usage
 
 Save it to `cbf`
