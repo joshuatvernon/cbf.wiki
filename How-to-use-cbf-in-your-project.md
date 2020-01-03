@@ -1,76 +1,76 @@
-### How `cbf` files
+### How to run `cbf` files
 
-`cbf` can run scripts in many ways
+`cbf` can run scripts in a lot of different ways...
 
 1. Save a `cbf` script and then run it via it's name or from the cbf menu
-```sh
-$ cbf -s script.yml
-$ cbf -r script
-? Choose an option (Use arrow keys)
-❯ install
-  build
-  clean
-  lint
-```
-or
-```sh
-$ cbf -s script.yml
-$ cbf
-? Select a script to run it, display help or quit? (Use arrow keys)
-❯ cbf ♚
-  help ?
-  quit ⦸
-```
+    ```sh
+    $ cbf -s script.yml
+    $ cbf -r script
+    ? Choose an option (Use arrow keys)
+    ❯ install
+      build
+      clean
+      lint
+    ```
+    or
+    ```sh
+    $ cbf -s script.yml
+    $ cbf
+    ? Select a script to run it, display help or quit? (Use arrow keys)
+    ❯ cbf ♚
+      help ?
+      quit ⦸
+    ```
 2. Run a script directly from the file
-```sh
-$ cbf -r script.yml
-Running dev script from cbf.yml file
+    ```sh
+    $ cbf -r script.yml
+    Running dev script from cbf.yml file
 
-? Choose an option (Use arrow keys)
-❯ install
-  build
-  clean
-  lint
-  test
-```
+    ? Choose an option (Use arrow keys)
+    ❯ install
+      build
+      clean
+      lint
+      test
+    ```
 3. Run scripts within `package.json` file
-```sh
-$ cbf
-Running scripts from package.json file
+    ```sh
+    $ cbf
+    Running scripts from package.json file
 
-? Choose an option (Use arrow keys)
-❯ lint ↓
-  circular
-  format
-  test
-  build
-  clean
-```
-or
-```sh
-$ cbf -j
-Running scripts from package.json file
+    ? Choose an option (Use arrow keys)
+    ❯ lint ↓
+      circular
+      format
+      test
+      build
+      clean
+    ```
+    or
+    ```sh
+    $ cbf -j
+    Running scripts from package.json file
 
-? Choose an option (Use arrow keys)
-❯ lint ↓
-  circular
-  format
-  test
-  build
-  clean
-```
+    ? Choose an option (Use arrow keys)
+    ❯ lint ↓
+      circular
+      format
+      test
+      build
+      clean
+    ```
 4. Run a script automatically by naming it `cbf` and adding it to your repo e.g. `cbf.yml` or `cbf.json`
-```
-$ cbf
-Running dev script from cbf.yml file
+    ```
+    $ cbf
+    Running dev script from cbf.yml file
 
-? Choose an option (Use arrow keys)
-❯ install
-  build
-  clean
-  lint
-  test
-```
+    ? Choose an option (Use arrow keys)
+    ❯ install
+      build
+      clean
+      lint
+      test
+    ```
 
 ### Examples
 
