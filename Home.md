@@ -7,5 +7,5 @@
 * [How to write an advanced `cbf` script](https://github.com/joshuatvernon/cbf/wiki/How-to-write-an-advanced-cbf-script)
 
 ### Projects
-* How to use `cbf` in your project
+* [How to use `cbf` in your project](https://github.com/joshuatvernon/cbf/wiki/How-to-use-cbf-in-your-project)
 * How to use `cbf` in your JavaScript with a `package.json` file
