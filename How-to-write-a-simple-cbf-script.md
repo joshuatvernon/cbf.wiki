@@ -32,7 +32,7 @@ hello:
 }
 ```
 
-You can fine more example advanced scripts [here](https://github.com/joshuatvernon/cbf/tree/master/examples/simple).
+You can find more example simple scripts [here](https://github.com/joshuatvernon/cbf/tree/master/examples/simple).
 
 ### Usage
 
