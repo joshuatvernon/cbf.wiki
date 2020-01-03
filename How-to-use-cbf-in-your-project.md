@@ -3,7 +3,7 @@
 `cbf` can run scripts in a lot of different ways...
 
 1. Save a `cbf` script and then run it via it's name or from the cbf menu
-    ```sh
+    ```
     $ cbf -s script.yml
     $ cbf -r script
     ? Choose an option (Use arrow keys)
@@ -13,7 +13,7 @@
       lint
     ```
     or
-    ```sh
+    ```
     $ cbf -s script.yml
     $ cbf
     ? Select a script to run it, display help or quit? (Use arrow keys)
@@ -22,7 +22,7 @@
       quit ⦸
     ```
 2. Run a script directly from the file
-    ```sh
+    ```
     $ cbf -r script.yml
     Running dev script from cbf.yml file
 
@@ -34,7 +34,7 @@
       test
     ```
 3. Run scripts within `package.json` file
-    ```sh
+    ```
     $ cbf
     Running scripts from package.json file
 
@@ -47,7 +47,7 @@
       clean
     ```
     or
-    ```sh
+    ```
     $ cbf -j
     Running scripts from package.json file
 
