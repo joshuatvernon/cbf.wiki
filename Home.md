@@ -1,4 +1,4 @@
-# CBF
+# CBF 🦥
 
 ## General
 * What is `cbf`?
