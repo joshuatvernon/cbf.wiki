@@ -1,6 +1,6 @@
 ### General
-* What is `cbf`?
-* How to use `cbf`?
+* [What is `cbf`?](https://github.com/joshuatvernon/cbf/wiki/What-is-cbf%3F)
+* [How to use `cbf`?](https://github.com/joshuatvernon/cbf/wiki/How-to-use-cbf%3F)
 
 ### Scripts
 * How to write a simple `cbf` script
